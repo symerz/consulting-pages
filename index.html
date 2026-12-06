@@ -56,7 +56,7 @@
           <p class="hero-lede">I diagnose difficult problems across Windows, Linux, networks, virtualization, databases, websites, and application hosting—then leave the system safer, clearer, and maintainable.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="tel:+18165190919">Call Daniel</a>
-            <a class="button button-secondary" href="#services">Choose a starting point</a>
+            <a class="button button-secondary" href="#services">View services and prices</a>
           </div>
           <p class="availability">Focused assessments, troubleshooting, migrations, and complex remediation—not routine help-desk coverage.</p>
         </div>
@@ -97,14 +97,14 @@
           <article class="service-card featured">
             <p class="service-number">01 / URGENT</p>
             <h3>Focused Diagnostic &amp; Recovery</h3>
-            <p class="price"><strong>$650</strong> prepaid</p>
+            <p class="price"><strong>$650</strong> invoiced after scope is confirmed</p>
             <p>Up to four remote hours on one production problem that has resisted normal support.</p>
             <ul>
               <li>Logs, configuration, and recent-change review</li>
               <li>Live diagnosis and approved corrective work</li>
               <li>Written findings and next actions</li>
             </ul>
-            <a href="tel:+18165190919">Discuss the problem <span aria-hidden="true">→</span></a>
+            <a href="#request" data-service="Focused Diagnostic &amp; Recovery">Request a diagnostic</a>
           </article>
 
           <article class="service-card">
@@ -117,7 +117,7 @@
               <li>Operational and configuration risks</li>
               <li>Priorities: stabilize, correct, improve</li>
             </ul>
-            <a href="tel:+18165190919">Request an assessment <span aria-hidden="true">→</span></a>
+            <a href="#request" data-service="Infrastructure Clarity Assessment">Request an assessment</a>
           </article>
 
           <article class="service-card">
@@ -130,7 +130,7 @@
               <li>Target architecture and migration phases</li>
               <li>Validation, rollback, and implementation scope</li>
             </ul>
-            <a href="tel:+18165190919">Plan the migration <span aria-hidden="true">→</span></a>
+            <a href="#request" data-service="Legacy-to-Modern Blueprint">Request a migration plan</a>
           </article>
         </div>
       </section>
@@ -178,7 +178,7 @@
               <li>Customer-facing chatbots: what they can see and promise</li>
             </ul>
             <p>A guided screen-share session, then a written report within three business days: <strong>fix now, fix next, improve later</strong>, with a 30-minute call to walk through it.</p>
-            <a class="button button-primary" href="tel:+18165190919">Book an AI setup review</a>
+            <a class="button button-primary" href="#request" data-service="AI Setup Security Review">Request an AI setup review</a>
             <p class="fine-print">This is a configuration review and advice, not a compliance certification. Current AI systems can be manipulated by crafted input; the review limits what a manipulated tool can reach and do. Testing live systems with crafted input requires separate written authorization.</p>
           </div>
         </div>
@@ -229,6 +229,30 @@
         </ol>
       </section>
 
+      <section class="section request-section" id="request" aria-labelledby="request-title">
+        <h2 id="request-title">Request a service</h2>
+        <p>I’ll confirm scope and availability first. If it’s a fit, I’ll send an invoice and arrange a time with you. There’s no payment or booking on this page.</p>
+        <form id="service-request" hidden>
+          <label for="request-service">Service</label>
+          <select id="request-service" required>
+            <option value="">Choose a service</option>
+            <option>Focused Diagnostic &amp; Recovery</option>
+            <option>Infrastructure Clarity Assessment</option>
+            <option>Legacy-to-Modern Blueprint</option>
+            <option>AI Setup Security Review</option>
+            <option>Not sure yet</option>
+          </select>
+          <label for="request-urgency">When do you need help?</label>
+          <select id="request-urgency"><option>Flexible</option><option>This week</option><option>Time-sensitive</option></select>
+          <label for="request-summary">What do you need help with?</label>
+          <textarea id="request-summary" rows="4" maxlength="600" aria-describedby="request-privacy" required></textarea>
+          <p id="request-privacy">Keep it brief. Don’t include passwords, access keys, logs, or customer records.</p>
+          <button type="submit" class="button button-primary">Open email draft</button>
+          <p>Review the draft and press Send in your email app. Your sending address is where I’ll reply.</p>
+        </form>
+        <p>No email app set up? Copy this address into your webmail: <a id="request-email" href="mailto:dan.symes@gmail.com">dan.symes@gmail.com</a>.</p>
+      </section>
+
       <section class="final-cta">
         <p class="eyebrow">When ordinary support has run out of answers</p>
         <h2>Put an experienced troubleshooter on the system.</h2>
@@ -237,6 +261,7 @@
         <small>Daniel R. Symes · Kansas City, Missouri · Remote consulting available</small>
       </section>
     </main>
+    <script src="./request.js" defer></script>
 
     <footer>
       <span>© 2026 Daniel R. Symes</span>

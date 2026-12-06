@@ -495,6 +495,34 @@ h3 {
   font-size: 0.85rem;
 }
 
+.request-section {
+  max-width: 46rem;
+  margin-inline: auto;
+  scroll-margin-top: 2rem;
+}
+
+.request-section form:not([hidden]) {
+  display: grid;
+  gap: .65rem;
+  margin-block: 1.5rem;
+}
+
+.request-section select,
+.request-section textarea {
+  width: 100%;
+  background: var(--bg-deep);
+  color: var(--text);
+  border: 1px solid var(--muted);
+  border-radius: .25rem;
+  padding: .75rem;
+  font: inherit;
+  color-scheme: dark;
+}
+
+.request-section :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.request-section button { justify-self: start; cursor: pointer; font: inherit; }
+.request-section a { overflow-wrap: anywhere; }
+
 .final-cta {
   display: flex;
   min-height: 560px;
